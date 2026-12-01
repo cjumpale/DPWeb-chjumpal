@@ -1,1 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 01: Z</title>
+</head>
+<body>
+    <h1>Chapter IV</h1>
+    <h2>Exercise 01: Z</h2>
 
+    <p>Only the best know how to display Z</p>
+
+    <pre>
+$ cat z
+Z
+    </pre>
+</body>
+</html>
