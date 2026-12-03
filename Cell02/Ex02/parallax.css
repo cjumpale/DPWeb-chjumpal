@@ -1,1 +1,41 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
+.image1, .image2 {
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image1 {
+    background-image: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1600");
+}
+
+.image2 {
+    background-image: url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1600");
+}
+
+.image1 span, .image2 span {
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 20px;
+    font-size: 25px;
+}
+
+.black {
+    height: 300px;
+    background-color: black;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
