@@ -1,1 +1,13 @@
+body {
+    display: flex;
+    justify-content: center;
+    padding-top: 100px;
+}
 
+#balloon {
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    border-radius: 50%;
+    cursor: pointer;
+}
