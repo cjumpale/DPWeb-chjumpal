@@ -1,1 +1,10 @@
+body {
+    text-align: center;
+    padding-top: 100px;
+    background-color: white;
+}
 
+button {
+    padding: 15px 30px;
+    cursor: pointer;
+}
